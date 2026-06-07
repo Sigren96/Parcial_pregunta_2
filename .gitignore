@@ -1,0 +1,35 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Archivos de entrenamiento (si los vuelves a usar)
+AugmentedAlzheimerDataset/
+*.h5
+*.keras
+*.zip
+
+# TensorFlow checkpoints
+checkpoint
+*.index
+*.data-00000-of-00001
